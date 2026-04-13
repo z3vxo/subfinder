@@ -13,6 +13,7 @@ var (
 	expectedAllSources = []string{
 		"alienvault",
 		"anubis",
+		"argosdns",
 		"bevigil",
 		"bufferover",
 		"c99",
